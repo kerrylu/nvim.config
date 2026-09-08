@@ -1,6 +1,6 @@
 return {
   'echasnovski/mini.nvim',
-  version = 'false',
+  version = false,
   config = function()
     require('mini.indentscope').setup()
     require('mini.comment').setup()
