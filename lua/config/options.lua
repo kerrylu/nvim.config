@@ -1,6 +1,6 @@
 -- Colors
 vim.opt.background = "dark"
-vim.cmd([[colorscheme tokyonight-moon]])
+vim.cmd([[colorscheme kanagawa-wave]])
 
 -- Show relative line numbers with an absolute number on the current line
 vim.opt.number = true

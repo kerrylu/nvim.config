@@ -1,2 +1,5 @@
 lazy-lock.json
 Session.vim
+.env
+.env.*
+!.env.example
