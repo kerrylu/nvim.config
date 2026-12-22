@@ -17,6 +17,11 @@ return {
   config = function()
     local lsp_zero = require('lsp-zero')
 
+    local cargo_bin = (vim.env.CARGO_HOME or vim.fn.expand('~/.cargo')) .. '/bin'
+    if vim.fn.executable('cargo') == 0 and vim.fn.executable(cargo_bin .. '/cargo') == 1 then
+      vim.env.PATH = cargo_bin .. ':' .. vim.env.PATH
+    end
+
     require('mason').setup({})
     require('mason-lspconfig').setup({
       ensure_installed = { "pyright", "lua_ls", "ts_ls", "rust_analyzer" },
